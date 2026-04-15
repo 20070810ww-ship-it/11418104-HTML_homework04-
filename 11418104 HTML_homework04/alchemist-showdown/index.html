@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>國家鍊金術師對決 - 真理之門</title>
+    <meta name="description" content="2026年度最大國家鍊金術師對決，見證終極真理的時刻。">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&family=Noto+Serif+TC:wght@400;700;900&family=Cinzel:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 100 100" width="30" height="30">
+                <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="6" fill="none"/>
+                <polygon points="50,15 80,75 20,75" stroke="currentColor" stroke-width="4" fill="none"/>
+                <polygon points="50,85 20,25 80,25" stroke="currentColor" stroke-width="4" fill="none"/>
+            </svg>
+            AMESTRIS
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">國家密令</a></li>
+            <li><a href="#schedule">實戰流程</a></li>
+            <li><a href="#hof">傳奇殿堂</a></li>
+            <li><a href="#info">陣地要塞</a></li>
+        </ul>
+        <a href="#info" class="cta-nav">取得國家資格</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- Background Alchemy Circle -->
+        <div class="hero-bg-circle">
+            <svg viewBox="0 0 600 600" class="fma-svg">
+                <!-- Outer circles -->
+                <circle cx="300" cy="300" r="280" stroke="currentColor" stroke-width="3" fill="none"/>
+                <circle cx="300" cy="300" r="265" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <circle cx="300" cy="300" r="250" stroke="currentColor" stroke-width="4" fill="none"/>
+                <!-- Geometric Star -->
+                <polygon points="300,50 516,425 84,425" stroke="currentColor" stroke-width="2" fill="none"/>
+                <polygon points="300,550 84,175 516,175" stroke="currentColor" stroke-width="2" fill="none"/>
+                <!-- Square -->
+                <rect x="123" y="123" width="354" height="354" stroke="currentColor" stroke-width="2" fill="none" transform="rotate(45 300 300)"/>
+                <!-- Inner circles -->
+                <circle cx="300" cy="300" r="140" stroke="currentColor" stroke-width="2" fill="none"/>
+                <!-- Nodes -->
+                <circle cx="300" cy="50" r="12" fill="currentColor"/>
+                <circle cx="516" cy="425" r="12" fill="currentColor"/>
+                <circle cx="84" cy="425" r="12" fill="currentColor"/>
+                <circle cx="300" cy="550" r="12" fill="currentColor"/>
+                <circle cx="84" cy="175" r="12" fill="currentColor"/>
+                <circle cx="516" cy="175" r="12" fill="currentColor"/>
+                
+                <text x="300" y="85" font-family="'Cinzel', serif" font-size="24" fill="currentColor" text-anchor="middle" letter-spacing="10" transform="rotate(15 300 300)">TRUTH</text>
+                <text x="300" y="85" font-family="'Cinzel', serif" font-size="24" fill="currentColor" text-anchor="middle" letter-spacing="10" transform="rotate(135 300 300)">EXCHANGE</text>
+                <text x="300" y="85" font-family="'Cinzel', serif" font-size="24" fill="currentColor" text-anchor="middle" letter-spacing="10" transform="rotate(255 300 300)">ALCHEMY</text>
+            </svg>
+        </div>
+
+        <canvas id="particles-canvas"></canvas>
+        
+        <div class="hero-content">
+            <h2 class="subtitle">State Alchemist Examination</h2>
+            <h1 class="title">國家鍊金<span>術師</span>對決</h1>
+            <p class="slogan">了解痛楚，突破極限。一不爲全，全不爲一。</p>
+            <div class="hero-actions">
+                <a href="#info" class="btn primary-btn">軍部報名 <i class="icon-arrow">→</i></a>
+                <a href="#about" class="btn secondary-btn">解密密令</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">國家密令 <span class="glow">ORDER</span></h2>
+            <div class="about-grid">
+                <div class="about-text military-card">
+                    <div class="stamp">TOP SECRET</div>
+                    <h3>追尋真理的巔峰試煉</h3>
+                    <p>亞美斯多利斯（Amestris）軍方最高指揮部頒發：當「等價交換」的原則面臨考驗，唯有最強的意志才能觸碰真理之門。鍊金術師們將在名為「大安森林公園」的軍事結界中展開殊死對決。</p>
+                    <p>這不僅是體術與軍械的碰撞，更是跨越法則的智慧交鋒。我們召集擁有「國家」稱號的精英，以及潛藏在民間的高手。在這裡，你將親眼目睹華麗的鍊成陣發動，感受大地與元素的共鳴。為爭奪傳說中「賢者之石」的線索而戰。</p>
+                </div>
+                <div class="about-visual glow-circle">
+                    <!-- Embedded SVG for section visual -->
+                    <svg viewBox="0 0 400 400" class="alchemy-visual">
+                        <circle cx="200" cy="200" r="190" stroke="var(--primary-red)" stroke-width="4" fill="none" opacity="0.8"/>
+                        <circle cx="200" cy="200" r="170" stroke="var(--primary-red)" stroke-width="2" fill="none" opacity="0.5"/>
+                        <polygon points="200,30 347,298 53,298" stroke="var(--primary-red)" stroke-width="2" fill="none" opacity="0.8"/>
+                        <polygon points="200,370 53,102 347,102" stroke="var(--primary-red)" stroke-width="2" fill="none" opacity="0.8"/>
+                        <rect x="90" y="90" width="220" height="220" stroke="var(--secondary-gold)" stroke-width="1.5" fill="none" transform="rotate(22.5 200 200)"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section (Timeline) -->
+    <section id="schedule" class="schedule section">
+        <div class="container">
+            <h2 class="section-title">實戰流程 <span class="glow">COMBAT</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time" data-time="10:00"></div>
+                    <div class="content military-card">
+                        <h3>軍方報到與結界開啟</h3>
+                        <p>鍊金術師進場驗證國家銀懷錶。發放特製鍊成用具，並由軍部工兵單位開啟大安森林公園防護結界。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time" data-time="11:30"></div>
+                    <div class="content military-card">
+                        <h3>第一階段：物質鍊成測驗</h3>
+                        <p>參賽者需在限定時間內，利用大自然素材構建武器與防禦工事。考驗無需畫陣的瞬間鍊成反應。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time" data-time="14:00"></div>
+                    <div class="content military-card">
+                        <h3>第二階段：無差別實戰演練</h3>
+                        <p>一對一淘汰制。軍方明令禁止使用人體鍊成，以不傷及性命、擊破對手銀懷錶為原則進行戰鬥。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time" data-time="16:30"></div>
+                    <div class="content military-card highlight">
+                        <h3>最終戰役：真理之門前</h3>
+                        <p>存活到最後的兩位國家級單位，將展開超越極限的對決，展現一為全、全為一的終極奧義。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time" data-time="18:00"></div>
+                    <div class="content military-card">
+                        <h3>授階典禮與結界解除</h3>
+                        <p>由大總統親自授予優勝者「賢者之石」碎片。結界解除，全員撤退。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hall of Fame Section -->
+    <section id="hof" class="hof section">
+        <div class="container">
+            <h2 class="section-title">傳奇殿堂 <span class="glow">LEGENDS</span></h2>
+            <div class="hof-grid">
+                <!-- Edward Elric -->
+                <div class="hof-card military-card">
+                    <div class="card-inner">
+                        <div class="hof-avatar">
+                            <img src="img/edward.webp" alt="艾德華·愛力克" class="hof-img">
+                        </div>
+                        <div class="hof-info">
+                            <div class="rank">軍屬特級 - 國家鍊金術師</div>
+                            <h3>艾德華·愛力克</h3>
+                            <p class="title-en">Edward Elric / Fullmetal Alchemist</p>
+                            <p class="desc">不用畫鍊成陣即可進行鍊成，慣用機械鎧為武器。史上最年輕獲得國家資格的天才。</p>
+                        </div>
+                        <div class="stamp approved">RECORDED</div>
+                    </div>
+                </div>
+                <!-- Roy Mustang -->
+                <div class="hof-card military-card">
+                    <div class="card-inner">
+                        <div class="hof-avatar">
+                            <img src="img/roy.jpg" alt="羅伊·馬斯坦古" class="hof-img zoom-in">
+                        </div>
+                        <div class="hof-info">
+                            <div class="rank">東方司令部 - 大佐</div>
+                            <h3>羅伊·馬斯坦古</h3>
+                            <p class="title-en">Roy Mustang / Flame Alchemist</p>
+                            <p class="desc">利用發火布手套摩擦產生火花，並操控空氣中氧氣濃度，以高威力的爆炎壓制戰場。</p>
+                        </div>
+                        <div class="stamp approved">RECORDED</div>
+                    </div>
+                </div>
+                <!-- Alex Armstrong -->
+                <div class="hof-card military-card">
+                    <div class="card-inner">
+                        <div class="hof-avatar">
+                            <img src="img/kimblee.png" alt="亞力士·路易·阿姆斯壯" class="hof-img zoom-in">
+                        </div>
+                        <div class="hof-info">
+                            <div class="rank">中央司令部 - 少校</div>
+                            <h3>亞力士·路易·阿姆斯壯</h3>
+                            <p class="title-en">Alex Louis Armstrong / Strong Arm Alchemist</p>
+                            <p class="desc">將鍊成陣刻在手甲上，結合超強肉體與阿姆斯壯家代代相傳的藝術般鍊金術打擊對手。</p>
+                        </div>
+                        <div class="stamp approved">RECORDED</div>
+                    </div>
+                </div>
+                <!-- Solf J. Kimblee -->
+                <div class="hof-card military-card">
+                    <div class="card-inner">
+                        <div class="hof-avatar is-wanted">
+                            <img src="img/alex.png" alt="佐爾夫·J·金普利" class="hof-img zoom-in">
+                        </div>
+                        <div class="hof-info">
+                            <div class="rank">前·國家鍊金術師 (收押中)</div>
+                            <h3>佐爾夫·J·金普利</h3>
+                            <p class="title-en">Solf J. Kimblee / Crimson Alchemist</p>
+                            <p class="desc">雙手刻有鍊成陣，只要雙手合十即可使接觸到的物體引發劇烈爆炸。危險度極高的戰鬥狂。</p>
+                        </div>
+                        <div class="stamp sealed">CLASSIFIED</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info & Register Section -->
+    <section id="info" class="info section">
+        <div class="container">
+            <div class="info-container military-card">
+                <div class="info-details">
+                    <h2 class="section-title">陣地要塞 <span class="glow">BASE</span></h2>
+                    <ul class="info-list">
+                        <li><strong>任務時間段：</strong> 2026年11月25日 10:00 - 18:30</li>
+                        <li><strong>決戰座標：</strong> 大安森林公園 露天陣地</li>
+                        <li><strong>指揮中心：</strong> 亞美斯多利斯（台灣司令部）</li>
+                        <li><strong>戰備支援：</strong> 溫莉機械鎧保養站 / 達布里斯肉店</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="javascript:void(0)" class="social-icon">本署</a>
+                        <a href="javascript:void(0)" class="social-icon">FB</a>
+                        <a href="javascript:void(0)" class="social-icon">IG</a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <!-- map overlay for styling -->
+                    <div class="map-overlay"></div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1807.3996538419614!2d121.5348981!3d25.0315357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a983b6e82845%3A0xeae06ce4ea140b95!2z5aSn5a6J5qOu5p6X5YWs5ZyS!5e0!3m2!1szh-TW!2stw!4v1713200000000!5m2!1szh-TW!2stw" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="flamel-cross">
+            <svg viewBox="0 0 100 150" width="40" height="60">
+                <!-- Simplified Flamel symbol -->
+                <path d="M 50 10 L 50 130 M 30 10 L 70 10 M 35 30 L 65 30 M 40 50 L 60 50" stroke="var(--primary-red)" stroke-width="4"/>
+                <path d="M 30 110 Q 10 90 30 50 Q 50 30 70 50 Q 90 90 70 110" stroke="var(--amestris-silver)" stroke-width="2" fill="none"/>
+            </svg>
+        </div>
+        <p>&copy; 2026 亞美斯多利斯 國家鍊金術師軍部指揮所. 保留所有權利。</p>
+        <div class="taboo-warning">
+            <p>※ 絕對禁忌 ※</p>
+            <p>嚴禁進行人體鍊成。違反者將面臨真理之門的反噬，並移交憲兵司令部嚴加制裁。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
